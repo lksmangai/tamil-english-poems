@@ -22,7 +22,7 @@ Sixteen pages: fourteen poems in Tamil and English for the days of the year, and
 | `new-year-2026/` | New Year 2026: a magic square |
 | `birthday-thanks/` | Thank you for the birthday wishes |
 
-Each folder holds its page and the pictures that page uses. Thirteen of the pages also carry a moving picture drawn from what the poem says (the New Year 2027 page has its own). Each can be paused, and none moves for a reader who has asked for no motion. `index.html` at the top is the list of all sixteen.
+Each folder holds its page and the pictures that page uses. Thirteen of the pages carry a short animated film of five illustrated scenes drawn from what the poem says, each scene captioned with the line it pictures (the New Year 2027 page has its own). The film can be paused, and none of it moves for a reader who has asked for no motion. `index.html` at the top is the list of all sixteen.
 
 Nine of the poems can be heard sung, in Tamil and in English: New Year 2027, New Year 2026, Pongal, Mother's Day, Father's Day, Doctors' Day, Independence Day, Diwali and the birthday thanks. Each of those folders holds `song-ta.mp3` and `song-en.mp3`, and the page has two buttons that play them. Nothing plays until a reader asks.
 
